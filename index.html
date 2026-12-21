@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lazarus Red — software, technology and useful commodities.">
+  <title>Lazarus Red | Software & Commodities</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">LAZARUS <span>RED</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#catalog">Catalog</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">WELCOME TO LAZARUS RED</p>
+      <h1>Software, technology<br>and everyday essentials.</h1>
+      <p>Explore our growing collection of digital products and selected commodities.</p>
+      <a class="button" href="#catalog">Explore the catalog</a>
+    </section>
+
+    <section id="catalog" class="catalog-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">OUR PRODUCTS</p>
+          <h2>Browse the catalog</h2>
+        </div>
+        <input id="search" type="search" placeholder="Search products…" aria-label="Search products">
+      </div>
+      <div class="filters" aria-label="Filter products">
+        <button class="filter active" data-category="All">All</button>
+        <button class="filter" data-category="Software">Software</button>
+        <button class="filter" data-category="Electronics">Electronics</button>
+        <button class="filter" data-category="Commodities">Commodities</button>
+      </div>
+      <div id="products" class="product-grid" aria-live="polite"></div>
+      <p class="hint">Product names, descriptions, prices and images are sample placeholders. Edit <code>products.js</code> to add your own items.</p>
+    </section>
+
+    <section id="about" class="about-section">
+      <p class="eyebrow">ABOUT LAZARUS RED</p>
+      <h2>A simple place to discover useful products.</h2>
+      <p>We bring together software and selected commodities. Our catalog will continue to grow as new products become available.</p>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Interested in a product?</h2>
+      <p>Contact us for availability, pricing and purchase arrangements.</p>
+      <a class="button button-light" href="mailto:YOUR-EMAIL@example.com?subject=Lazarus%20Red%20product%20enquiry">Email Lazarus Red</a>
+      <p class="hint">Replace the sample email link with your business email in <code>index.html</code>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> Lazarus Red</span>
+    <span>All rights reserved.</span>
+  </footer>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
